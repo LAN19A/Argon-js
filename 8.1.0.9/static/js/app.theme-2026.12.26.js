@@ -1661,8 +1661,7 @@
                     }],
 
 
-
-                    e("base-dropdown", {
+t.show_client.Surfboard ? e("base-dropdown", {
     staticClass: "sub-button",
     scopedSlots: t._u([{
         key: "title",
@@ -1700,7 +1699,7 @@
             t._v("扫描二维码导入订阅")
         ])
     ])
-]),
+]) : t._e(),
                     staticClass: "dropdown-item"
                 }, [t._v("复制 Surfboard 订阅")]), e("a", {
                     staticClass: "dropdown-item",
