@@ -1482,296 +1482,257 @@
                                 staticClass: "col"
                             }, [e("h6", {
                                 staticClass: "text-uppercase text-muted ls-1 mb-1"
- 
- 
- 
- 
- 
-}, [t._v(" 我的订阅 ")]), e("h5", {
-    staticClass: "h3 mb-0"
-}, [t._v("节点链接")])])])]
-},
-proxy: !0
-}])
-}, [t.sub.plan_id ? e("div", {
-    staticClass: "chart-body"
-}, [
-    t.show_client.Hiddify ? e("base-dropdown", {
-        staticClass: "sub-button",
-        scopedSlots: t._u([{
-            key: "title",
-            fn: function() {
-                return [e("base-button", {
-                    staticClass: "dropdown-toggle"
-                }, [t._v(" Hiddify 订阅 ")])]
-            },
-            proxy: !0
-        }], null, !1, 3478043667)
-    }, [
-        e("a", {
-            directives: [{
-                name: "clipboard",
-                rawName: "v-clipboard:copy",
-                value: t.sub.subscribe_url + "?flag=hiddify/LAN",
-                expression: "sub.subscribe_url + '?flag=hiddify/LAN'",
-                arg: "copy"
-            }, {
-                name: "clipboard",
-                rawName: "v-clipboard:success",
-                value: t.copySublink,
-                expression: "copySublink",
-                arg: "success"
-            }],
-            staticClass: "dropdown-item"
-        }, [t._v("复制 Hiddify 订阅")]),
-        e("a", {
-            staticClass: "dropdown-item",
-            on: {
-                click: function(e) {
-                    return t.importSublink("hiddify")
-                }
-            }
-        }, [t._v("一键导入 Hiddify")])
-    ]) : t._e(),
+                            }, [t._v(" 我的订阅 ")]), e("h5", {
+                                staticClass: "h3 mb-0"
+                            }, [t._v("节点链接")])])])]
+                        },
+                        proxy: !0
+                    }])
+                }, [t.sub.plan_id ? e("div", {
+                    staticClass: "chart-body"
+                }, [t.show_client.Hiddify ? e("base-dropdown", {
+                    staticClass: "sub-button",
+                    scopedSlots: t._u([{
+                        key: "title",
+                        fn: function() {
+                            return [e("base-button", {
+                                staticClass: "dropdown-toggle"
+                            }, [t._v(" Hiddify 订阅 ")])]
+                        },
+                        proxy: !0
+                    }], null, !1, 3478043667)
+                }, [e("a", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=hiddify/LAN",
+                        expression: "sub.subscribe_url + '?flag=hiddify/LAN'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "dropdown-item"
+                }, [t._v("复制 Hiddify 订阅")]), e("a", {
+                    staticClass: "dropdown-item",
+                    on: {
+                        click: function(e) {
+                            return t.importSublink("hiddify")
+                        }
+                    }
+                }, [t._v("一键导入 Hiddify")])]) : t._e(), t.show_client.Clash ? e("base-dropdown", {
+                    staticClass: "sub-button",
+                    scopedSlots: t._u([{
+                        key: "title",
+                        fn: function() {
+                            return [e("base-button", {
+                                staticClass: "dropdown-toggle",
+                                attrs: {
+                                    type: "primary"
+                                }
+                            }, [t._v(" Clash 订阅 ")])]
+                        },
+                        proxy: !0
+                    }], null, !1, 2653774506)
+                }, [e("a", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=clash",
+                        expression: "sub.subscribe_url + '?flag=clash'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "dropdown-item"
+                }, [t._v("复制 Clash 订阅")]), e("a", {
+                    staticClass: "dropdown-item",
+                    on: {
+                        click: function(e) {
+                            return t.importSublink("clash")
+                        }
+                    }
+                }, [t._v("一键导入 Clash")])]) : t._e(), t.show_client.Shadowrocket ? e("base-dropdown", {
+                    staticClass: "sub-button",
+                    scopedSlots: t._u([{
+                        key: "title",
+                        fn: function() {
+                            return [e("base-button", {
+                                staticClass: "dropdown-toggle",
+                                attrs: {
+                                    type: "info"
+                                }
+                            }, [t._v(" Shadowrocket 订阅 ")])]
+                        },
+                        proxy: !0
+                    }], null, !1, 2395143647)
+                }, [e("a", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=shadowrocket",
+                        expression: "sub.subscribe_url + '?flag=shadowrocket'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "dropdown-item"
+                }, [t._v("复制 Shadowrocket 订阅")]), e("a", {
+                    staticClass: "dropdown-item",
+                    on: {
+                        click: function(e) {
+                            return t.importSublink("shadowrocket")
+                        }
+                    }
+                }, [t._v("一键导入 Shadowrocket")])]) : t._e(),
 
-    t.show_client.Clash ? e("base-dropdown", {
-        staticClass: "sub-button",
-        scopedSlots: t._u([{
-            key: "title",
-            fn: function() {
-                return [e("base-button", {
-                    staticClass: "dropdown-toggle",
+e("base-dropdown", {
+    staticClass: "sub-button",
+    scopedSlots: t._u([{
+        key: "title",
+        fn: function() {
+            return [e("base-button", {
+                staticClass: "dropdown-toggle",
+                attrs: {
+                    type: "info"
+                }
+            }, [t._v("订阅二维码")])]
+        },
+        proxy: !0
+    }], null, !1, 1837264910)
+}, [
+    e("div", {
+        staticClass: "dropdown-item",
+        style: {
+            textAlign: "center",
+            padding: "10px"
+        }
+    }, [
+        e("img", {
+            attrs: {
+                src: "https://api.qrtool.cn/?text=" + encodeURIComponent(t.sub.subscribe_url) + "&size=500&margin=20&level=H",
+                width: "200",
+                alt: "订阅二维码"
+            },
+            style: {
+                display: "block",
+                width: "200px",
+                maxWidth: "100%",
+                height: "auto",
+                margin: "10px auto"
+            }
+        })
+    ])
+]),
+
+t.show_client.Surge ? e("base-button", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=surge",
+                        expression: "sub.subscribe_url + '?flag=surge'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "sub-button",
+                    attrs: {
+                        type: "secondary"
+                    }
+                }, [t._v("Surge 订阅")]) : t._e(), t.show_client.V2Ray ? e("base-button", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=v2rayn",
+                        expression: "sub.subscribe_url + '?flag=v2rayn'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "sub-button",
+                    attrs: {
+                        type: "danger"
+                    }
+                }, [t._v(" 复制 V2Ray 订阅")]) : t._e(), t.show_client.Surfboard ? e("base-dropdown", {
+                    staticClass: "sub-button",
+                    scopedSlots: t._u([{
+                        key: "title",
+                        fn: function() {
+                            return [e("base-button", {
+                                staticClass: "dropdown-toggle",
+                                attrs: {
+                                    type: "warning"
+                                }
+                            }, [t._v(" Surfboard 订阅 ")])]
+                        },
+                        proxy: !0
+                    }], null, !1, 3643416049)
+                }, [e("a", {
+                    directives: [{
+                        name: "clipboard",
+                        rawName: "v-clipboard:copy",
+                        value: t.sub.subscribe_url + "?flag=surfboard",
+                        expression: "sub.subscribe_url + '?flag=surfboard'",
+                        arg: "copy"
+                    }, {
+                        name: "clipboard",
+                        rawName: "v-clipboard:success",
+                        value: t.copySublink,
+                        expression: "copySublink",
+                        arg: "success"
+                    }],
+                    staticClass: "dropdown-item"
+                }, [t._v("复制 Surfboard 订阅")]), e("a", {
+                    staticClass: "dropdown-item",
+                    on: {
+                        click: function(e) {
+                            return t.importSublink("surfboard")
+                        }
+                    }
+                }, [t._v("一键导入 Surfboard")])]) : t._e()], 1) : e("div", {
+                    staticClass: "card-body text-center"
+                }, [e("a-empty", {
+                    attrs: {
+                        image: "https://www.leigod.com/article/img/battlenet/blizzard/blizzard_partThree_img4.png",
+                        "image-style": {
+                            height: "60px"
+                        }
+                    }
+                }, [e("span", {
+                    attrs: {
+                        slot: "description"
+                    },
+                    slot: "description"
+                }, [t._v(" 暂无套餐 ")]), e("a-button", {
                     attrs: {
                         type: "primary"
+                    },
+                    on: {
+                        click: function(e) {
+                            return t.$router.push({
+                                path: "/plan"
+                            })
+                        }
                     }
-                }, [t._v(" Clash 订阅 ")])]
-            },
-            proxy: !0
-        }], null, !1, 2653774506)
-    }, [
-        e("a", {
-            directives: [{
-                name: "clipboard",
-                rawName: "v-clipboard:copy",
-                value: t.sub.subscribe_url + "?flag=clash",
-                expression: "sub.subscribe_url + '?flag=clash'",
-                arg: "copy"
-            }, {
-                name: "clipboard",
-                rawName: "v-clipboard:success",
-                value: t.copySublink,
-                expression: "copySublink",
-                arg: "success"
-            }],
-            staticClass: "dropdown-item"
-        }, [t._v("复制 Clash 订阅")]),
-        e("a", {
-            staticClass: "dropdown-item",
-            on: {
-                click: function(e) {
-                    return t.importSublink("clash")
-                }
-            }
-        }, [t._v("一键导入 Clash")])
-    ]) : t._e(),
-
-    t.show_client.Shadowrocket ? e("base-dropdown", {
-        staticClass: "sub-button",
-        scopedSlots: t._u([{
-            key: "title",
-            fn: function() {
-                return [e("base-button", {
-                    staticClass: "dropdown-toggle",
-                    attrs: {
-                        type: "info"
-                    }
-                }, [t._v(" Shadowrocket 订阅 ")])]
-            },
-            proxy: !0
-        }], null, !1, 2395143647)
-    }, [
-        e("a", {
-            directives: [{
-                name: "clipboard",
-                rawName: "v-clipboard:copy",
-                value: t.sub.subscribe_url + "?flag=shadowrocket",
-                expression: "sub.subscribe_url + '?flag=shadowrocket'",
-                arg: "copy"
-            }, {
-                name: "clipboard",
-                rawName: "v-clipboard:success",
-                value: t.copySublink,
-                expression: "copySublink",
-                arg: "success"
-            }],
-            staticClass: "dropdown-item"
-        }, [t._v("复制 Shadowrocket 订阅")]),
-        e("a", {
-            staticClass: "dropdown-item",
-            on: {
-                click: function(e) {
-                    return t.importSublink("shadowrocket")
-                }
-            }
-        }, [t._v("一键导入 Shadowrocket")])
-    ]) : t._e(),
-
-    /* 独立订阅二维码按钮 */
-    e("base-dropdown", {
-        staticClass: "sub-button",
-        scopedSlots: t._u([{
-            key: "title",
-            fn: function() {
-                return [e("base-button", {
-                    staticClass: "dropdown-toggle",
-                    attrs: {
-                        type: "info"
-                    }
-                }, [t._v(" 订阅二维码 ")])]
-            },
-            proxy: !0
-        }], null, !1, 2395143648)
-    }, [
-        e("div", {
-            staticClass: "dropdown-item",
-            style: {
-                textAlign: "center",
-                padding: "10px"
-            }
-        }, [
-            e("img", {
-                attrs: {
-                    src: "https://api.qrtool.cn/?text=" + encodeURIComponent(t.sub.subscribe_url) + "&size=500&margin=20&level=H",
-                    width: "200",
-                    alt: "订阅二维码"
-                },
-                style: {
-                    display: "block",
-                    width: "200px",
-                    maxWidth: "100%",
-                    height: "auto",
-                    margin: "10px auto"
-                }
-            }),
-            e("div", [
-                t._v("扫描二维码导入订阅")
-            ])
-        ])
-    ]),
-
-    t.show_client.Surge ? e("base-button", {
-        directives: [{
-            name: "clipboard",
-            rawName: "v-clipboard:copy",
-            value: t.sub.subscribe_url + "?flag=surge",
-            expression: "sub.subscribe_url + '?flag=surge'",
-            arg: "copy"
-        }, {
-            name: "clipboard",
-            rawName: "v-clipboard:success",
-            value: t.copySublink,
-            expression: "copySublink",
-            arg: "success"
-        }],
-        staticClass: "sub-button",
-        attrs: {
-            type: "secondary"
-        }
-    }, [t._v("Surge 订阅")]) : t._e(),
-
-    t.show_client.V2Ray ? e("base-button", {
-        directives: [{
-            name: "clipboard",
-            rawName: "v-clipboard:copy",
-            value: t.sub.subscribe_url + "?flag=v2rayn",
-            expression: "sub.subscribe_url + '?flag=v2rayn'",
-            arg: "copy"
-        }, {
-            name: "clipboard",
-            rawName: "v-clipboard:success",
-            value: t.copySublink,
-            expression: "copySublink",
-            arg: "success"
-        }],
-        staticClass: "sub-button",
-        attrs: {
-            type: "danger"
-        }
-    }, [t._v(" 复制 V2Ray 订阅")]) : t._e(),
-
-    t.show_client.Surfboard ? e("base-dropdown", {
-        staticClass: "sub-button",
-        scopedSlots: t._u([{
-            key: "title",
-            fn: function() {
-                return [e("base-button", {
-                    staticClass: "dropdown-toggle",
-                    attrs: {
-                        type: "warning"
-                    }
-                }, [t._v(" Surfboard 订阅 ")])]
-            },
-            proxy: !0
-        }], null, !1, 3643416049)
-    }, [
-        e("a", {
-            directives: [{
-                name: "clipboard",
-                rawName: "v-clipboard:copy",
-                value: t.sub.subscribe_url + "?flag=surfboard",
-                expression: "sub.subscribe_url + '?flag=surfboard'",
-                arg: "copy"
-            }, {
-                name: "clipboard",
-                rawName: "v-clipboard:success",
-                value: t.copySublink,
-                expression: "copySublink",
-                arg: "success"
-            }],
-            staticClass: "dropdown-item"
-        }, [t._v("复制 Surfboard 订阅")]),
-        e("a", {
-            staticClass: "dropdown-item",
-            on: {
-                click: function(e) {
-                    return t.importSublink("surfboard")
-                }
-            }
-        }, [t._v("一键导入 Surfboard")])
-    ]) : t._e()
-], 1) : e("div", {
-    staticClass: "card-body text-center"
-}, [
-    e("a-empty", {
-        attrs: {
-            image: "https://www.leigod.com/article/img/battlenet/blizzard/blizzard_partThree_img4.png",
-            "image-style": {
-                height: "60px"
-            }
-        }
-    }, [
-        e("span", {
-            attrs: {
-                slot: "description"
-            },
-            slot: "description"
-        }, [t._v(" 暂无套餐 ")]),
-        e("a-button", {
-            attrs: {
-                type: "primary"
-            },
-            on: {
-                click: function(e) {
-                    return t.$router.push({
-                        path: "/plan"
-                    })
-                }
-            }
-
-
-
-
-                    
                 }, [t._v(" 添加套餐 ")])], 1)], 1)])], 1), e("div", {
                     staticClass: "col-xl-6"
                 }, [e("card", {
