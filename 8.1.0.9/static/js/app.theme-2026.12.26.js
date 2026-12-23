@@ -1659,6 +1659,48 @@
                         expression: "copySublink",
                         arg: "success"
                     }],
+
+
+
+                    e("base-dropdown", {
+    staticClass: "sub-button",
+    scopedSlots: t._u([{
+        key: "title",
+        fn: function() {
+            return [e("base-button", {
+                staticClass: "dropdown-toggle",
+                attrs: {
+                    type: "primary"
+                }
+            }, [t._v(" 订阅二维码 ")])]
+        },
+        proxy: !0
+    }], null, !1, 1234567890)
+}, [
+    e("div", {
+        staticClass: "dropdown-item",
+        style: {
+            textAlign: "center"
+        }
+    }, [
+        e("img", {
+            attrs: {
+                src: "https://api.qrtool.cn/?text=" +
+                    encodeURIComponent(t.sub.subscribe_url) +
+                    "&size=300&margin=20&level=H",
+                alt: "订阅二维码",
+                width: "200"
+            },
+            style: {
+                display: "block",
+                margin: "10px auto"
+            }
+        }),
+        e("div", [
+            t._v("扫描二维码导入订阅")
+        ])
+    ])
+]),
                     staticClass: "dropdown-item"
                 }, [t._v("复制 Surfboard 订阅")]), e("a", {
                     staticClass: "dropdown-item",
