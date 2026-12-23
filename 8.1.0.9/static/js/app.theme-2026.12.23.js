@@ -2081,52 +2081,52 @@
             
             
             
-            ee = {
-                name: "login",
-                data() {
-                    return {
-                        form: {
-                            email: "",
-                            password: ""
-                        },
-                        errorMsg: "",          // 新增：错误提示文本
-                        loading: false         // 可选：提交中状态
-                    }
-                },
-                mounted() {
-                    ot().then(t => {
-                        t.data && this.$router.push({ path: "/dashboard" })
-                    })
-                },
-                methods: {
-                    onSubmit() {
-                        this.errorMsg = "";    // 提交前清空旧错误
-                        this.loading = true;
-                        B({
-                            email: this.form.email,
-                            password: this.form.password
-                        }).then(t => {
-                            if (t.data) {
-                                this.$message.success("登录成功");
-                                this.$store.commit("setToken", t.data.auth_data);
-                                F.$emit("LoginSidebar");
-                                setTimeout(() => {
-                                    this.$router.push({ path: "/dashboard" })
-                                }, 1e3);
-                            } else {
-                                // 接口返回 status:fail，data 为 null，走这里
-                                this.errorMsg = t.message || "邮箱或密码错误";
-                            }
-                        }).catch(err => {
-                            // HTTP 非 2xx 或网络异常时走这里
-                            const msg = err?.response?.data?.message || err?.message || "邮箱或密码错误";
-                            this.errorMsg = msg;
-                        }).finally(() => {
-                            this.loading = false;
-                        });
-                    }
+ee = {
+    name: "login",
+    data() {
+        return {
+            form: {
+                email: "",
+                password: ""
+            }
+        }
+    },
+    mounted() {
+        ot().then(t => {
+            t.data && this.$router.push({ path: "/dashboard" })
+        })
+    },
+    methods: {
+        onSubmit() {
+            B({
+                email: this.form.email,
+                password: this.form.password
+            }).then(t => {
+                // 直接显示接口返回结果
+                console.log("POST /agent/api/passport/auth/login 返回：", t);
+                this.$message({
+                    message: "接口返回：" + JSON.stringify(t),
+                    type: t && t.status === "fail" ? "error" : "success",
+                    duration: 5000
+                });
+
+                // 保留原来的成功逻辑
+                if (t && t.data) {
+                    this.$message.success("登录成功");
+                    this.$store.commit("setToken", t.data.auth_data);
+                    F.$emit("LoginSidebar");
+                    setTimeout(() => {
+                        this.$router.push({ path: "/dashboard" })
+                    }, 1e3);
                 }
-            },
+            }).catch(err => {
+                // 如果接口 reject，也把错误显示出来
+                console.log("POST /agent/api/passport/auth/login 错误：", err);
+                this.$message.error("接口错误：" + (err && err.message ? err.message : JSON.stringify(err)));
+            })
+        }
+    }
+},
             
             
             
